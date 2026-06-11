@@ -1,0 +1,5 @@
+akshare>=1.12.0
+pandas>=1.5
+numpy>=1.23
+plotly>=5.10
+streamlit>=1.25
